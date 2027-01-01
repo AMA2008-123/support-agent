@@ -1,3 +1,6 @@
+# support-agent
+Created an agent that handles customer support messages with tools, never refunds without a person's approval, and can't be tricked.
+
 # AZ4C Campus Assignment, Level 5: a support agent with safe actions
 
 Welcome. This is the Level 5 assignment of AZ4C's campus drive. It should take **about 12 to 16 hours**, and you
